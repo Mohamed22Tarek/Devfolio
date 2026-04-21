@@ -1,0 +1,317 @@
+/* Start Section & Navbar */
+.section-one {
+    background-image: url(../images/hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+.nav-bar-all {
+    z-index: 1000;
+}
+.section-one .header .container .content-text h1 {
+    font-size: 72px;
+}
+.section-one .header .container .content-text p::after{
+    content: "D";
+    animation-name: starter;
+    animation-duration: 5s;
+    animation-timing-function: initial;
+    animation-iteration-count:infinite ;   
+}
+@keyframes starter{
+ 0%{
+    content: "De|";
+}
+ 7%{
+    content: "Devl|";
+}
+ 14%{
+    content: "Devlop|";
+}
+ 21%{
+    content: "Devloper|";
+}
+ 28%{
+    content: "ph|";
+}
+ 35%{
+    content: "phot|";
+}
+ 42%{
+    content: "photog|";
+}
+ 49%{
+    content: "photogra|";
+}
+ 56%{
+    content: "photograph|";
+}
+ 63%{
+    content: "photographer|";
+}
+ 70%{
+    content: "Fr|";
+}
+ 77%{
+    content: "Free|";
+}
+ 84%{
+    content: "Freela|";
+}
+ 91%{
+    content: "Freelanc|";
+}
+ 100%{
+    content: "Freelancer|";
+}
+}
+.section-one .header {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.container ul .nav-item {
+    margin-inline: 10px;
+}
+.container ul .nav-item .nav-link {
+    line-height: 30PX;
+    font-weight: 600;
+    font-family: "Roboto", sans-serif;
+}
+.container ul .nav-item .active {
+    position: relative;
+}
+.container ul .nav-item .active::after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 70%;
+    background-color: #fff;
+    bottom: 5px;
+    left: 5px;
+}
+/* End Section & Navbar */
+/* Start Section Two */
+.drow-1 {
+    width: 85%;
+}
+.drow-4 {
+    width: 90%;
+}
+.about-prof .prof-text p span {
+    color: #00000083;
+}
+.about-prof-content h2 {
+    position: relative;
+    width: 30%;
+    margin-bottom: 20px;
+}
+.about-prof-content h2::after {
+    content: "";
+    position: absolute;
+    height: 3px;
+    width: 60%;
+    background-color: #3D90D7;
+    bottom: 0;
+    top: 30px;
+    left: 0;
+    margin-top: 10px;
+}
+.about-prof-content p {
+    font-size: 20px;
+    color: #4E4E4E;
+    margin-block: 20px;
+}
+/* End Section Two */
+/* Start Section Three */
+.section-three .services .services-text h1 {
+    font-size: 50PX;
+    font-family: system-ui, "Segoe UI", "Roboto", "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+.section-three .services .services-text p {
+    position: relative;
+    margin-block: 10px;
+}
+.section-three .services .services-text p::after {
+    content: "";
+    position: absolute;
+    bottom: -70%;
+    left: 45%;
+    height: 5px;
+    width: 10%;
+    background-color: #3D90D7;
+}
+.section-three .services .services-cards .card {
+    width: 30%;
+    text-align: center;
+    margin-block: 20px;
+    border-radius: 5%;
+}
+.section-three .services .services-cards a i {
+    font-size: 60px;
+    border: solid;
+    border-width: 10px !important;
+    color: #000;
+    background-color: white;
+    border-color: #3D90D7;
+    transition: 0.7s all;
+}
+.section-three .services .services-cards .card:hover i {
+    background-color: #3A59D1;
+    border-color: rgba(255, 255, 255, 0.693);
+    color: white;
+}
+.section-three .services .services-cards h3 {
+    font-size: 23px;
+}
+.section-three .services .services-cards p {
+    color: #4E4E4E;
+}
+/* End Section Three */
+/* Start Section Four */
+.section-four {
+    height: 50vh;
+    background-image: url(../images/counters-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-top: 3rem;
+}
+.section-four-layer {
+    background-color: rgba(0, 120, 255, 0.7);
+    height: 100%;
+}
+.numbar .num-card a i {
+    border: solid 10px rgba(255, 255, 255, 0.693);
+    ;
+    font-size: 32px;
+    padding: 10px;
+    color: white;
+}
+/* End Section Four */
+/* Start Section Five */
+.portfolio .portfolio-text p {
+    position: relative;
+    margin-block: 20px;
+}
+.portfolio .portfolio-text p::after {
+    content: "";
+    position: absolute;
+    bottom: -90%;
+    left: 45%;
+    height: 3px;
+    width: 10%;
+    background-color: #3D90D7;
+}
+.portfolio .portfolio-card .card {
+    width: 30%;
+    margin-block: 20px;
+}
+.portfolio .portfolio-card .card .img-scroll {
+    overflow: hidden;
+    cursor: pointer;
+}
+.portfolio .portfolio-card .card img {
+    transition: 1s all;
+}
+.portfolio .portfolio-card .card img:hover {
+    scale: 1.5;
+}
+/* End Section Five */
+/* Start Section Six */
+.section-six {
+    background-image: url(../images/Farm.jpg);
+    background-position: center;
+    background-size: cover;
+
+}
+.section-six .section-six-layer {
+    background-color: rgba(51, 153, 255, 0.9);
+}
+.slide .icon-content .icons img {
+    width: 10%;
+}
+.slide .carousel-indicators [data-bs-target] {
+    height: 13px;
+    width: 13px;
+    border-radius: 50%;
+    margin-inline: 5px;
+}
+/* End Section Six */
+/* Start Section seven */
+.blog .blog-text h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+.blog .blog-text p {
+    position: relative;
+}
+.blog .blog-text p::after {
+    content: "";
+    position: absolute;
+    height: 3px;
+    width: 10%;
+    background-color: #3D90D7;
+    bottom: -60%;
+    left: 45%;
+}
+.blog .col-content a{
+    color: #000;
+    transition: 0.7s all;
+}
+.blog .col-content a:hover{
+    color: #3D90D7;
+}
+
+
+.col-content span {
+    position: relative;
+    left: 35%;
+    transform: translateY(-50%);
+}
+
+.col-contact .contact-text a {
+    color: #000;
+    transition: 0.5s all;
+}
+
+.col-contact .contact-text a:hover {
+    color: #3D90D7;
+}
+/* End Section seven */
+/* Start Last section */
+.form-section .form-content h2 ,.form-section .form-text h2 {
+    position: relative;
+    color: #000;
+}
+.form-section .form-content h2::after , .form-section .form-text h2::after{
+    content: "";
+    position: absolute;
+    height: 3px;
+    width: 15%;
+    bottom: -20%;
+    left: 0;
+    background-color: #3D90D7;
+}
+.form-section .form-content form  .btn-div{
+    padding-bottom: 100px;
+}
+.form-section .form-text .form-text-two .icon i{
+    color: #000;
+    border: 4px solid #3D90D7;
+    cursor: pointer;
+    transition: 0.5s all;
+}
+.form-section .form-text .form-text-two .icon i:hover{
+color: #fff;
+border-color: #aaaaaa7c;
+background-color: #3D90D7;
+}
+.btn-scroll a i{
+background-color: #3A59D1;
+border: solid 1px #3A59D1;
+padding-inline: 15px;
+padding-block: 15px;
+position: fixed;
+bottom: 1%;
+right: 5%;
+z-index: 1000;
+}
+/* End Last section */
